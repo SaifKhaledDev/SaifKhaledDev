@@ -88,16 +88,6 @@ A desktop management application developed as a university team project.
 
 Designed to organize clinic operations, patient records, appointments, and doctor schedules.
 
-### ✨ MEMORA
-**HTML | CSS | JavaScript | Tailwind CSS**
-
-Founder and Developer of MEMORA, a creative digital brand focused on personalized digital invitations and interactive memory pages.
-
-### 🤖 Vocabulary Telegram Bot
-**Python | SQLite | Telegram Bot API**
-
-A vocabulary learning bot designed to help users review English words through scheduled repetition and progress tracking.
-
 ### 🌐 Web Development Projects
 **React | JavaScript | Tailwind CSS**
 
